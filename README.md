@@ -21,6 +21,6 @@ lenguaje natural e inteligencia artificial.
 - Priorización de tickets.
 - Generación de respuestas sugeridas.
 
-## Aplicación desplegada
+## Aplicación desplegada en Streamlit
 
-https://TU-APLICACION.streamlit.app
+https://agrocloud-ai-8fkhtvyln9q7au4eaf67bx.streamlit.app/
